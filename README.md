@@ -1,4 +1,4 @@
-\# Reproducible Iris Project
+# Reproducible Iris Project
 
 
 
@@ -8,7 +8,7 @@ It uses `uv` to manage a Python environment and records exact package versions i
 
 
 
-\## Dataset
+## Dataset
 
 
 
@@ -20,7 +20,7 @@ The Iris dataset contains measurements of iris flowers from different species.
 
 
 
-\## Dependencies
+## Dependencies
 
 
 
@@ -28,13 +28,13 @@ This project uses:
 
 
 
-\- pandas
+- pandas
 
-\- matplotlib
+- matplotlib
 
 
 
-\## What the Script Does
+## What the Script Does
 
 
 
@@ -42,19 +42,19 @@ The script:
 
 
 
-\- reads the Iris dataset from `data/iris.csv`,
+- reads the Iris dataset from `data/iris.csv`,
 
-\- prints the first rows of the dataset,
+- prints the first rows of the dataset,
 
-\- prints summary statistics,
+- prints summary statistics,
 
-\- counts flowers by species,
+- counts flowers by species,
 
-\- creates a bar chart showing the number of flowers by species.
+- creates a bar chart showing the number of flowers by species.
 
 
 
-\## How to Reproduce the Environment
+## How to Reproduce the Environment
 
 
 
